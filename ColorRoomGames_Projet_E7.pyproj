@@ -11,6 +11,7 @@
     <OutputPath>.</OutputPath>
     <Name>ColorRoomGames_Projet_E7</Name>
     <RootNamespace>ColorRoomGames_Projet_E7</RootNamespace>
+    <SuppressEnvironmentCreationPrompt>True</SuppressEnvironmentCreationPrompt>
   </PropertyGroup>
   <PropertyGroup Condition=" '$(Configuration)' == 'Debug' ">
     <DebugSymbols>true</DebugSymbols>
@@ -22,6 +23,24 @@
   </PropertyGroup>
   <ItemGroup>
     <Compile Include="ColorRoomGames_Projet_E7.py" />
+    <Compile Include="components\buttons.py" />
+    <Compile Include="components\displays.py" />
+    <Compile Include="components\sliders.py" />
+    <Compile Include="components\__init__.py" />
+    <Compile Include="layouts\learner_view.py" />
+    <Compile Include="layouts\teacher_view.py" />
+    <Compile Include="layouts\__init__.py" />
+    <Compile Include="logic\scoring.py" />
+    <Compile Include="logic\__init__.py" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="requirements.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="assets\" />
+    <Folder Include="components\" />
+    <Folder Include="layouts\" />
+    <Folder Include="logic\" />
   </ItemGroup>
   <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)\Python Tools\Microsoft.PythonTools.targets" />
   <!-- Uncomment the CoreCompile target to enable the Build command in
